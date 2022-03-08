@@ -6,13 +6,13 @@ Version 4 is the second major rewrite of Necrobot. The goal is to push the archi
 
 ### Bot Architecture
 * Strip down the DB class to only the methods that are actually shared
-* Rework utilities functions and attach them to the bot
-* Allow for utilities functions to be reloaded hot
+* Rework utility functions and attach them to the bot
+* Allow for utility functions to be reloaded hot
 * Implement cooldowns fully
-* Implememnt **Verified Events** to strengthen blacklist
-* Make use of Views instead of react menues
+* Implement **Verified Events** to strengthen blacklist
+* Make use of Views instead of react menus
 * Leverage advanced converters (Greedy, Optional)
-* New, paginated, help page (embeded?)
+* New, paginated, help page (embedded?)
 * General update of commands
 
 ### Development
@@ -29,4 +29,4 @@ Version 4 is the second major rewrite of Necrobot. The goal is to push the archi
 * Bot Dashboard
 * Dockerised
 * Redis cache
-* More customisability in a simpler way
+* More customizability in a simpler way
