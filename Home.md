@@ -1,10 +1,8 @@
-# NecroBot
 
-Refactoring from the ground up
-
-
-## V4
+# V4
 Version 4 is the second major rewrite of Necrobot. The goal is to push the architecture, and development, to a nearly professional level using what I've learned since the last rewrite, 4 years ago. 
+
+## Main Features
 
 ### Bot Architecture
 * Strip down the DB class to only the methods that are actually shared
